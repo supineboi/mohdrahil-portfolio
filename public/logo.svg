@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 112" role="img" aria-labelledby="title desc">
+  <title id="title">MRK Full Stack Engineer</title>
+  <desc id="desc">A rounded capsule logo with MRK lettering, an accent square, and Full Stack Engineer text.</desc>
+  <style>
+    .capsule { fill: var(--background-color, #ffffff); stroke: var(--border-color, #111111); stroke-width: 3.5; }
+    .brand, .descriptor { fill: var(--text-color, #111111); }
+    .accent { fill: var(--dot-color, #f3922a); }
+    .divider { stroke: var(--text-color, #111111); stroke-width: 1.8; }
+    .brand {
+      font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif;
+      font-size: 55px;
+      font-weight: 900;
+      letter-spacing: -5px;
+    }
+    .descriptor {
+      font-family: "Arial", "Helvetica Neue", sans-serif;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: 3.2px;
+    }
+  </style>
+
+  <g id="logo-mark">
+    <rect class="capsule" x="2.5" y="2.5" width="635" height="107" rx="53.5" />
+    <text class="brand" x="35" y="75">MRK</text>
+    <rect class="accent" x="169" y="63" width="13" height="13" rx="2" />
+    <line class="divider" x1="213" y1="31" x2="213" y2="81" />
+    <text class="descriptor" x="244" y="67">FULL STACK ENGINEER</text>
+  </g>
+</svg>

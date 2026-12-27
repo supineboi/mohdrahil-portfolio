@@ -10,7 +10,7 @@ function Hero() {
       <div className="hero-grid">
         <div className="hero-copy">
           <motion.p className="eyebrow hero-eyebrow" initial={{ opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }}>
-            <span className="availability-dot" /> FULL STACK ENGINEER <span className="eyebrow-divider">·</span>
+            <span className="availability-dot" /> SOFTWARE DEVELOPER <span className="eyebrow-divider">·</span>
           </motion.p>
           <motion.h1 initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 0.08, duration: 0.65 }}>
             Building software<br />that <span>moves work</span><br />forward<span className="hero-period">.</span>

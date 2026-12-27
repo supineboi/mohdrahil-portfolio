@@ -1,3 +1,4 @@
+import { FiBriefcase, FiCalendar } from 'react-icons/fi';
 import Reveal from '../ui/Reveal';
 import SectionHeading from '../ui/SectionHeading';
 import { experience } from '../../data/resumeData';
@@ -13,18 +14,23 @@ function Experience() {
       />
       <div className="experience-list">
         {experience.map((job, index) => (
-          <Reveal className="experience-item" key={job.company} delay={index * 0.06}>
-            <div className="experience-meta">
-              <span className="experience-index">0{index + 1}</span>
-              <span>{job.period}</span>
-            </div>
-            <div className="experience-main">
-              <div className="experience-heading">
-                <div><h3>{job.role}</h3><p>{job.company}</p></div>
+          <Reveal className="experience-card" key={job.company} delay={index * 0.06}>
+            <div className="experience-card-head">
+              <div className="experience-card-title">
+                <span className="experience-index">{String(index + 1).padStart(2, '0')}</span>
+                <div>
+                  <p className="experience-company"><FiBriefcase aria-hidden="true" /> {job.company}</p>
+                  <h3>{job.role}</h3>
+                </div>
+              </div>
+              <div className="experience-meta">
+                <span className="experience-period"><FiCalendar aria-hidden="true" /> {job.period}</span>
                 <span className="experience-kind">{job.kind}</span>
               </div>
-              <ul>{job.points.map(point => <li key={point}>{point}</li>)}</ul>
             </div>
+            <ul className="experience-points">
+              {job.points.map(point => <li key={point}>{point}</li>)}
+            </ul>
           </Reveal>
         ))}
       </div>

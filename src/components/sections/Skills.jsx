@@ -1,5 +1,5 @@
 import {
-  FiCode, FiCpu, FiDatabase, FiGlobe, FiLayers,
+  FiCloud, FiCode, FiCreditCard, FiCpu, FiDatabase, FiGlobe, FiLayers, FiLink, FiServer, FiTool,
 } from 'react-icons/fi';
 import Reveal from '../ui/Reveal';
 import SectionHeading from '../ui/SectionHeading';
@@ -7,7 +7,17 @@ import TechnologyBadge from '../ui/TechnologyBadge';
 import { skills } from '../../data/resumeData';
 
 function Skills() {
-  const icons = [FiCode, FiLayers, FiCpu, FiDatabase, FiGlobe];
+  const categoryIcons = {
+    Programming: FiCode,
+    Frontend: FiLayers,
+    Backend: FiServer,
+    'AI & Agentic Systems': FiCpu,
+    Databases: FiDatabase,
+    'Cloud & APIs': FiCloud,
+    'Third-Party Integrations': FiLink,
+    'Payments & Billing': FiCreditCard,
+    'Tools & Platforms': FiTool,
+  };
 
   return (
     <section className="section-wrap section-block skills-section" id="skills">
@@ -19,10 +29,14 @@ function Skills() {
       />
       <div className="skills-grid">
         {skills.map((group, index) => {
-          const Icon = icons[index] || FiCode;
+          const Icon = categoryIcons[group.category] || FiGlobe;
           return (
             <Reveal className="skill-group" key={group.category} delay={index * 0.04}>
-              <div className="skill-group-heading"><Icon /><h3>{group.category}</h3><span>0{index + 1}</span></div>
+              <div className="skill-group-heading">
+                <Icon aria-hidden="true" />
+                <h3>{group.category}</h3>
+                <span>{String(index + 1).padStart(2, '0')}</span>
+              </div>
               <div className="skill-tags">{group.items.map(item => <TechnologyBadge key={item} name={item} />)}</div>
             </Reveal>
           );
