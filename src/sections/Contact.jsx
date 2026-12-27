@@ -1,53 +1,27 @@
-import { motion } from 'framer-motion';
-import Section from '../components/Section';
-import Button from '../components/Button';
-import SocialLinks from '../components/SocialLinks';
-import { FaEnvelope } from 'react-icons/fa';
-import { contact, personalInfo } from '../data/resumeData';
+import { FiArrowUpRight } from 'react-icons/fi';
+import Reveal from '../components/ui/Reveal';
+import { personalInfo } from '../data/resumeData';
 
-const Contact = () => {
+function Contact() {
   return (
-    <Section 
-      id="contact" 
-      title={contact.title}
-      subtitle={contact.description}
-      className="bg-white dark:bg-gray-900"
-    >
-      <motion.div
-        initial={{ opacity: 0, scale: 0.9 }}
-        whileInView={{ opacity: 1, scale: 1 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.5 }}
-        className="max-w-2xl mx-auto text-center"
-      >
-        <div className="bg-gradient-to-br from-primary-50 to-blue-50 dark:from-gray-800 dark:to-gray-900 rounded-2xl p-10 shadow-xl border border-gray-200 dark:border-gray-700">
-          <div className="mb-8">
-            <p className="font-semibold text-gray-900 dark:text-white mb-2">
-              {personalInfo.email}
-            </p>
+    <section className="contact-section" id="contact">
+      <div className="section-wrap contact-inner">
+        <Reveal>
+          <p className="eyebrow"><span>06</span> / WHAT’S NEXT</p>
+          <h2>Have a good problem?<br /><span>Let’s solve it.</span></h2>
+          <p className="contact-copy">I’m open to conversations about engineering opportunities, interesting products, and thoughtful collaborations.</p>
+          <a className="button button-primary contact-button" href={`mailto:${personalInfo.email}`}>Start a conversation <FiArrowUpRight /></a>
+        </Reveal>
+        <Reveal className="contact-aside" delay={0.12}>
+          <div><span>EMAIL</span><a href={`mailto:${personalInfo.email}`}>{personalInfo.email} <FiArrowUpRight /></a></div>
+          <div className="contact-socials">
+            <a href={personalInfo.social.github} target="_blank" rel="noreferrer">GitHub <FiArrowUpRight /></a>
+            <a href={personalInfo.social.linkedin} target="_blank" rel="noreferrer">LinkedIn <FiArrowUpRight /></a>
           </div>
-
-          <Button
-            href={`mailto:${personalInfo.email}`}
-            variant="primary"
-            size="lg"
-            icon={<FaEnvelope />}
-            className="mb-8"
-          >
-            {contact.cta}
-          </Button>
-
-          <div className="flex justify-center">
-            <SocialLinks
-              linkedin={personalInfo.social.linkedin}
-              github={personalInfo.social.github}
-              email={personalInfo.email}
-            />
-          </div>
-        </div>
-      </motion.div>
-    </Section>
+        </Reveal>
+      </div>
+    </section>
   );
-};
+}
 
 export default Contact;

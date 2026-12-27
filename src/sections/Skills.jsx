@@ -1,35 +1,35 @@
-import Section from '../components/Section';
-import SkillBadge from '../components/SkillBadge';
+import {
+  FiCode, FiCpu, FiDatabase, FiGlobe, FiLayers,
+} from 'react-icons/fi';
+import Reveal from '../components/ui/Reveal';
+import SectionHeading from '../components/ui/SectionHeading';
+import TechnologyBadge from '../components/ui/TechnologyBadge';
 import { skills } from '../data/resumeData';
 
-const Skills = () => {
+function Skills() {
+  const icons = [FiCode, FiLayers, FiCpu, FiDatabase, FiGlobe];
+
   return (
-    <Section 
-      id="skills" 
-      title="Skills & Technologies"
-      subtitle="Technologies and tools I work with"
-      className="bg-gray-50 dark:bg-gray-800"
-    >
-      <div className="space-y-10 max-w-4xl mx-auto">
-        {Object.entries(skills).map(([category, skillList], categoryIndex) => (
-          <div key={category} className="space-y-4">
-            <h3 className="text-xl md:text-2xl font-bold text-gray-900 dark:text-white mb-4">
-              {category}
-            </h3>
-            <div className="flex flex-wrap gap-3">
-              {skillList.map((skill, index) => (
-                <SkillBadge 
-                  key={skill} 
-                  skill={skill} 
-                  index={categoryIndex * 10 + index}
-                />
-              ))}
-            </div>
-          </div>
-        ))}
+    <section className="section-wrap section-block skills-section" id="skills">
+      <SectionHeading
+        number="04"
+        eyebrow="Tools of the trade"
+        title={<>A broad toolkit.<br /><span>Depth where it counts.</span></>}
+        description="Technologies I’ve used to build products, integrate platforms, and operate backend systems."
+      />
+      <div className="skills-grid">
+        {skills.map((group, index) => {
+          const Icon = icons[index] || FiCode;
+          return (
+            <Reveal className="skill-group" key={group.category} delay={index * 0.04}>
+              <div className="skill-group-heading"><Icon /><h3>{group.category}</h3><span>0{index + 1}</span></div>
+              <div className="skill-tags">{group.items.map(item => <TechnologyBadge key={item} name={item} />)}</div>
+            </Reveal>
+          );
+        })}
       </div>
-    </Section>
+    </section>
   );
-};
+}
 
 export default Skills;

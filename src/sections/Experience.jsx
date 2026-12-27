@@ -1,22 +1,35 @@
-import Section from '../components/Section';
-import TimelineItem from '../components/TimelineItem';
+import Reveal from '../components/ui/Reveal';
+import SectionHeading from '../components/ui/SectionHeading';
 import { experience } from '../data/resumeData';
 
-const Experience = () => {
+function Experience() {
   return (
-    <Section 
-      id="experience" 
-      title="Work Experience"
-      subtitle="Professional journey and key achievements"
-      className="bg-white dark:bg-gray-900"
-    >
-      <div className="max-w-4xl mx-auto">
+    <section className="section-wrap section-block" id="experience">
+      <SectionHeading
+        number="03"
+        eyebrow="The journey"
+        title={<>Experience that<br /><span>shapes the work.</span></>}
+        description="Roles, responsibilities, and the engineering problems I’ve worked on along the way."
+      />
+      <div className="experience-list">
         {experience.map((job, index) => (
-          <TimelineItem key={job.id} data={job} index={index} />
+          <Reveal className="experience-item" key={job.company} delay={index * 0.06}>
+            <div className="experience-meta">
+              <span className="experience-index">0{index + 1}</span>
+              <span>{job.period}</span>
+            </div>
+            <div className="experience-main">
+              <div className="experience-heading">
+                <div><h3>{job.role}</h3><p>{job.company}</p></div>
+                <span className="experience-kind">{job.kind}</span>
+              </div>
+              <ul>{job.points.map(point => <li key={point}>{point}</li>)}</ul>
+            </div>
+          </Reveal>
         ))}
       </div>
-    </Section>
+    </section>
   );
-};
+}
 
 export default Experience;

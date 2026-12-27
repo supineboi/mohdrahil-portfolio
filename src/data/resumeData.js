@@ -2,15 +2,12 @@ import profileImage from '../assets/images/profile.jpg';
 
 export const personalInfo = {
   name: 'Mohd Rahil Khan',
-  initials: 'MRK',
-  title: 'Full Stack Engineer',
   email: 'khanmohdrahil44@gmail.com',
   profileImage,
   resume: './resume.pdf',
   social: {
     linkedin: 'https://www.linkedin.com/in/justrahil',
     github: 'https://github.com/supineboi',
-    portfolio: 'https://portfolio.justrahil.com',
   },
 };
 
@@ -178,8 +175,20 @@ export const experience = [
   },
 ];
 
-export const education = {
-  degree: 'B.Tech — Electronics and Communication Engineering',
-  institution: 'University Institute of Technology, RGPV',
-  period: 'Jul 2019 — Jul 2023',
-};
+export const education = [
+  {
+    degree: 'B.Tech — Electronics and Communication Engineering',
+    institution: 'University Institute of Technology, RGPV',
+    period: 'Jul 2019 — Jul 2023',
+  },
+  {
+    degree: 'Higher Secondary School',
+    institution: 'Fr. Angel Co-ed Sr. Sec. School',
+    period: 'Apr 2018 — Apr 2019',
+  },
+  {
+    degree: 'High School',
+    institution: 'Fr. Angel Co-ed Sr. Sec. School',
+    period: 'Apr 2016 — Apr 2017',
+  },
+];

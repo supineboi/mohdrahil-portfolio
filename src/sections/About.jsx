@@ -1,33 +1,35 @@
-import Section from '../components/Section';
-import { summary, personalInfo } from '../data/resumeData';
+import { FiArrowUpRight } from 'react-icons/fi';
+import Reveal from '../components/ui/Reveal';
+import SectionHeading from '../components/ui/SectionHeading';
+import { highlights, personalInfo, summary } from '../data/resumeData';
 
-const About = () => {
+function About() {
   return (
-    <Section 
-      id="about" 
-      title="About Me"
-      className="bg-white dark:bg-gray-900"
-    >
-      <div className="max-w-3xl mx-auto">
-        <p className="text-lg text-gray-700 dark:text-gray-300 leading-relaxed mb-6">
-          {summary}
-        </p>
-        <div className="grid grid-cols-1 gap-6 mt-8">
-          <div className="bg-gray-50 dark:bg-gray-800 p-6 rounded-lg border border-gray-200 dark:border-gray-700">
-            <h3 className="text-sm font-semibold text-gray-500 dark:text-gray-400 uppercase tracking-wide mb-2">
-              Email
-            </h3>
-            <a 
-              href={`mailto:${personalInfo.email}`}
-              className="text-lg font-medium text-primary-600 dark:text-primary-400 hover:underline"
-            >
-              {personalInfo.email}
-            </a>
-          </div>
-        </div>
+    <section className="section-wrap section-block" id="about">
+      <SectionHeading
+        number="01"
+        eyebrow="A little about me"
+        title={<>Engineer by craft.<br /><span>Curious by default.</span></>}
+        description="I like working where product thinking meets engineering depth — solving real problems without making the system harder to maintain."
+      />
+      <div className="about-layout">
+        <Reveal className="about-copy">
+          <p className="large-copy">{summary}</p>
+          <p className="body-copy">My experience spans product engineering, third-party platform integrations, distributed processing, data architecture, and AI-assisted workflows. I care about clear boundaries, secure execution, useful abstractions, and the details that make software dependable.</p>
+          <a className="text-link" href={`mailto:${personalInfo.email}`}>Have a project in mind? Let’s talk <FiArrowUpRight /></a>
+        </Reveal>
+        <Reveal className="stat-grid" delay={0.12}>
+          {highlights.map((item, index) => (
+            <div className="stat-card" key={item.label}>
+              <span className="stat-number">{item.value}</span>
+              <span className="stat-label">{item.label}</span>
+              <span className="stat-index">0{index + 1}</span>
+            </div>
+          ))}
+        </Reveal>
       </div>
-    </Section>
+    </section>
   );
-};
+}
 
 export default About;

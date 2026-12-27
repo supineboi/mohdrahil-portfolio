@@ -1,43 +1,32 @@
-import { motion } from 'framer-motion';
-import Section from '../components/Section';
+import Reveal from '../components/ui/Reveal';
+import SectionHeading from '../components/ui/SectionHeading';
 import { education } from '../data/resumeData';
 
-const Education = () => {
+function Education() {
   return (
-    <Section 
-      id="education" 
-      title="Education"
-      className="bg-gray-50 dark:bg-gray-800"
-    >
-      <div className="max-w-3xl mx-auto">
-        {education.map((edu, index) => (
-          <motion.div
-            key={edu.id}
-            initial={{ opacity: 0, y: 30 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.5, delay: index * 0.1 }}
-            className="bg-white dark:bg-gray-900 rounded-lg p-8 shadow-lg border border-gray-200 dark:border-gray-700"
-          >
-            <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
-              {edu.degree}
-            </h3>
-            <p className="text-primary-600 dark:text-primary-400 font-semibold text-lg mb-2">
-              {edu.institution}
-            </p>
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between text-gray-600 dark:text-gray-400">
-              <p className="font-medium">{edu.duration}</p>
+    <section className="section-wrap section-block education-section" id="education">
+      <SectionHeading
+        number="05"
+        eyebrow="Education"
+        title={<>Education &<br /><span>academic foundations.</span></>}
+        description="Academic background from university through secondary school."
+      />
+      <div className="education-list">
+        {education.map((entry, index) => (
+          <Reveal className="education-entry" key={entry.degree} delay={index * 0.06}>
+            <div className="education-meta">
+              <span className="education-index">0{index + 1}</span>
+              <span>{entry.period}</span>
             </div>
-            {edu.description && (
-              <p className="mt-4 text-gray-700 dark:text-gray-300">
-                {edu.description}
-              </p>
-            )}
-          </motion.div>
+            <div className="education-entry-copy">
+              <h3>{entry.degree}</h3>
+              <p>{entry.institution}</p>
+            </div>
+          </Reveal>
         ))}
       </div>
-    </Section>
+    </section>
   );
-};
+}
 
 export default Education;

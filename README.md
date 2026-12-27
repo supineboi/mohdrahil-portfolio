@@ -1,6 +1,6 @@
 # Mohd Rahil Khan — Portfolio
 
-A responsive personal portfolio built with React, Vite, Tailwind CSS, and Framer Motion.
+A responsive personal portfolio built with React, Vite, custom CSS, and Framer Motion.
 
 ## Run locally
 
@@ -25,7 +25,7 @@ Most portfolio content lives in `src/data/resumeData.js`:
 - Featured projects
 - Work experience and education
 
-Replace `src/assets/images/profile.jpg` to update the hero photograph. Replace `public/resume.pdf` to update the downloadable resume.
+Replace `src/assets/images/profile.jpg` to update the hero photograph. Replace `public/profile.jpg` to update the social preview image, and `public/resume.pdf` to update the downloadable resume.
 
 ## Deployment
 
