@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import {
   FiArrowUpRight, FiCheck, FiMenu, FiMonitor, FiMoon, FiSettings, FiSun, FiX,
 } from 'react-icons/fi';
+import logoSvg from '../../assets/logo.svg?raw';
 import { personalInfo } from '../../data/resumeData';
 import { COLOR_PALETTES } from '../../hooks/useTheme';
 
@@ -58,9 +59,7 @@ const Header = ({
     <header className="site-header">
       <nav className="nav-shell" aria-label="Main navigation">
         <a href="#home" className="wordmark" onClick={() => setOpen(false)}>
-          <svg className="wordmark-logo" viewBox="0 0 640 112" role="img" aria-label="Mohd Rahil Khan — Full Stack Engineer">
-            <use href={`${import.meta.env.BASE_URL}logo.svg#logo-mark`} />
-          </svg>
+          <span className="wordmark-logo" dangerouslySetInnerHTML={{ __html: logoSvg }} />
         </a>
         <div className={`nav-links ${open ? 'nav-links-open' : ''}`}>
           {navItems.map(([label, href]) => (

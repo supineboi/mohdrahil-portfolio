@@ -213,6 +213,10 @@ html.has-three-cursor input, html.has-three-cursor textarea, html.has-three-curs
   display: block;
   width: 250px;
   max-width: 100%;
+}
+.site-header .wordmark-logo svg {
+  display: block;
+  width: 100%;
   height: auto;
 }
 .wordmark-dot { color: var(--accent); }

@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 112" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 112" class="mrk-logo" role="img" aria-labelledby="title desc">
   <title id="title">MRK Full Stack Engineer</title>
   <desc id="desc">A rounded capsule logo with MRK lettering, an accent square, and Full Stack Engineer text.</desc>
   <style>
-    .capsule { fill: var(--background-color, #ffffff); stroke: var(--border-color, #111111); stroke-width: 3.5; }
-    .brand, .descriptor { fill: var(--text-color, #111111); }
-    .accent { fill: var(--dot-color, #f3922a); }
-    .divider { stroke: var(--text-color, #111111); stroke-width: 1.8; }
-    .brand {
+    .mrk-logo .capsule { fill: var(--background-color, #ffffff); stroke: var(--border-color, #111111); stroke-width: 3.5; }
+    .mrk-logo .brand, .mrk-logo .descriptor { fill: var(--text-color, #111111); }
+    .mrk-logo .accent { fill: var(--dot-color, #f3922a); }
+    .mrk-logo .divider { stroke: var(--text-color, #111111); stroke-width: 1.8; }
+    .mrk-logo .brand {
       font-family: "Arial Black", "Helvetica Neue", Arial, sans-serif;
       font-size: 55px;
       font-weight: 900;
       letter-spacing: -5px;
     }
-    .descriptor {
+    .mrk-logo .descriptor {
       font-family: "Arial", "Helvetica Neue", sans-serif;
       font-size: 14px;
       font-weight: 700;
