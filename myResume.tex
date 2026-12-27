@@ -1,0 +1,200 @@
+\documentclass{resume}
+
+\usepackage[left=0.45in,top=0.42in,right=0.45in,bottom=0.42in]{geometry}
+\usepackage{hyperref}
+\usepackage{fontawesome5}
+\usepackage{enumitem}
+
+% ---------- Compact but readable ----------
+\setlist[itemize]{
+    leftmargin=*,
+    itemsep=1.5pt,
+    topsep=2pt,
+    parsep=0pt,
+    partopsep=0pt
+}
+
+\setlength{\parskip}{0pt}
+\setlength{\parsep}{0pt}
+
+\begin{document}
+
+\vspace*{-0.8cm}
+
+%----------------------------------------------------------------------------------------
+% HEADER
+%----------------------------------------------------------------------------------------
+
+\begin{center}
+    {\LARGE \textbf{MOHD RAHIL KHAN}} \\[4pt]
+
+    \faEnvelope\ 
+    \href{mailto:khanmohdrahil44@gmail.com}{khanmohdrahil44@gmail.com}
+    \quad
+    \faPhone\ +91 7987105532
+    \\[3pt]
+
+    \faLinkedin\ 
+    \href{https://www.linkedin.com/in/justrahil}{/justrahil}
+    \quad
+    \faGithub\ 
+    \href{https://github.com/supineboi}{/supineboi}
+    \quad
+    \faGlobe\ 
+    \href{https://portfolio.justrahil.com}{portfolio.justrahil.com}
+\end{center}
+
+\vspace{5pt}
+
+%----------------------------------------------------------------------------------------
+% PROFESSIONAL SUMMARY
+%----------------------------------------------------------------------------------------
+
+\begin{rSection}{PROFESSIONAL SUMMARY}
+\vspace{6pt}
+
+% Full Stack Engineer with 3+ years of experience building scalable SaaS platforms, high-volume data pipelines, and production-grade integrations. Experienced in distributed systems, database migrations, secure authentication, performance optimization, and modular architecture.
+
+Full Stack Engineer with 4 years of experience building scalable SaaS platforms, AI-powered applications, high-volume data pipelines, and distributed background processing systems. Experienced in Node.js, React.js, AWS, DynamoDB, MongoDB, Agentic RAG, multi-agent systems, MCP, and OAuth 2.0. Skilled in designing AI-driven workflows, database migrations, payment integrations, and production-grade third-party API integrations.
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% SKILLS
+%----------------------------------------------------------------------------------------
+\vspace{10pt}
+\begin{rSection}{SKILLS}
+\vspace{6pt}
+
+\begin{tabular}{ @{} >{\bfseries}l @{\hspace{3ex}} l }
+Programming & JavaScript (ES6+), Python, PHP, C++ \\
+Frontend & React.js, Next.js, TypeScript, Redux, Three.js, R3F, GSAP, JQuery, Tailwind CSS\\
+Backend & Node.js, Express.js, Pug, Ejs, Django, FastApi, Drupal, BullMQ\\
+AI \& Agentic Systems & Agentic RAG, LLM Tool Calling, Multi-Agent Systems \\
+Databases & MongoDB, PostgreSQL, MySQL, MSSQL, DynamoDB, Redis \\
+Cloud \& APIs & AWS (EC2, ECS, S3, Lambda, SNS, CloudWatch), Docker, REST APIs, OAuth 2.0 \\
+Third-Party Integrations & Meta Ads, Google Ads, LinkedIn Ads, HubSpot, Mailchimp, Klaviyo, Webflow \\
+Payments \& Billing & Stripe Checkout, Razorpay Subscriptions, PhonePe Payments \\
+Tools \& Platforms & Docker, Git, GitHub, Postman, VS Code, Jupyter Notebook \\
+\end{tabular}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% WORK EXPERIENCE
+%----------------------------------------------------------------------------------------
+\vspace{10pt}
+\begin{rSection}{WORK EXPERIENCE}
+\vspace{6pt}
+
+\textbf{Software Developer, Fragmatic}
+\hfill \textbf{Delhi $\cdot$ Oct 2023 -- Sept 2026}
+\vspace{2pt}
+
+\begin{itemize}
+\item Built an Agentic RAG AI assistant that retrieves product data, analyzes it, and executes approved actions such as creating segments or experiences through validated tools.
+\vspace{2pt}
+\item Added tenant-aware RAG context retrieval and grounding checks so LLM responses use relevant customer analytics and organization data instead of unsupported assumptions.
+\vspace{2pt}
+\item Designed safety controls for AI-generated mutations, requiring explicit user confirmation before updates or deletions and preventing unauthorized actions.
+\vspace{2pt}
+\item Engineered an email automation SaaS using a multi-agent AI workflow, breaking automation into modular tasks and specialized agents for campaign execution, targeting, scheduling, templates, and rule-based workflows.
+\vspace{2pt}
+\item Independently designed and implemented multiple third-party integrations from scratch, owning API integration, authentication, token lifecycle, synchronization, and troubleshooting while mentoring team members on integration development.
+\vspace{2pt}
+\item Designed high-throughput background job processing using Node.js and BullMQ for reliable campaign execution and distributed batch processing across millions of user profiles.
+\vspace{2pt}
+\item Led migration from MongoDB/Mongoose to DynamoDB/Dynamoose, introducing reusable data abstractions, custom ORM extensions, Redis caching, and multi-tenant data isolation.
+\vspace{2pt}
+\item Architected OAuth 2.0 authentication with dynamic client registration and token exchange for secure OpenAI MCP integrations; developed MCP-compatible applications for SaaS workflows and OpenAI App Directory validation.
+\vspace{2pt}
+\item Built and optimized Next.js applications with token-based authentication, 2FA, Redux Toolkit, modular architecture, and internal tools for AWS cost monitoring, stress testing, and performance optimization.
+\vspace{2pt}
+\item Built advanced audience segmentation and attribution pipelines integrating Meta, Google, and LinkedIn campaign data, with configurable UTM tracking for targeted marketing workflows.
+\vspace{2pt}
+\item Implemented Razorpay subscription billing with recurring subscriptions, plan upgrades, prorated billing, add-on credits, and cancellation workflows.
+\vspace{2pt}
+\end{itemize}
+
+\vspace{14pt}
+
+\textbf{Associate Software Developer, OpenSense Labs}
+\hfill \textbf{Bhopal $\cdot$ Jul 2023 -- Oct 2023}
+\vspace{2pt}
+
+\begin{itemize}
+
+\item Developed Drupal applications using custom modules and theming with responsive, accessible UI.
+\vspace{2pt}
+\item Implemented background job pipelines for large-scale CSV exports using scheduling and streaming.
+\vspace{2pt}
+\end{itemize}
+
+\vspace{14pt}
+
+\textbf{Full Stack Engineer (Freelance)}
+\hfill \textbf{Bhopal $\cdot$ Oct 2022 -- Jul 2023}
+\vspace{2pt}
+
+\begin{itemize}
+
+\item Built and deployed a Django-based e-commerce platform for Green Diary Farm with MS SQL integration and secure PhonePe payment gateway.
+\vspace{2pt}
+\item Developed an admin dashboard supporting invoicing, order management, inventory tracking, and reporting workflows.
+\vspace{2pt}
+\end{itemize}
+
+\end{rSection}
+
+%----------------------------------------------------------------------------------------
+% PROJECTS
+%----------------------------------------------------------------------------------------
+\vspace{10pt}
+\begin{rSection}{PROJECTS}
+\vspace{6pt}
+
+\textbf{TrashBillion -- AI-Powered Full-Stack Marketplace}
+\hfill \textbf{Personal Project $\cdot$ In Progress}
+
+\begin{itemize}
+
+\item Designed and developed a satirical e-commerce marketplace for listing, discovering, and purchasing waste materials using Node.js, Express.js, Pug, Sequelize, and MySQL.
+
+\vspace{2pt}
+
+\item Implemented backend workflows for user authentication, product listings, category and unit management, inventory tracking, and order processing, supported by relational database associations.
+
+\vspace{2pt}
+
+\item Integrated Stripe Checkout Sessions API for payment processing, implementing webhook-based payment verification and reliable order fulfillment using database transactions and idempotency safeguards.
+
+\vspace{2pt}
+
+\item Integrated Google's Gemini Interactions API to build an AI-powered customer support assistant, enabling retrieval-grounded responses and application functionality through tool calling.
+
+\vspace{2pt}
+
+\item Developed custom AI tool handlers to query marketplace listings, retrieve database-backed information, and return structured results for AI-driven interactions.
+
+\vspace{2pt}
+
+\item Structured the application using a modular Express.js architecture, separating routes, controllers, Sequelize models, AI agent logic, and tool definitions.
+
+\end{itemize}
+
+\end{rSection}
+%----------------------------------------------------------------------------------------
+% EDUCATION
+%----------------------------------------------------------------------------------------
+\vspace{10pt}
+\begin{rSection}{EDUCATION}
+\vspace{6pt}
+
+\textbf{B.Tech – Electronics and Communication Engineering}
+\hfill Jul 2019 -- Jul 2023
+
+University Institute of Technology, RGPV, Bhopal
+
+\end{rSection}
+
+\end{document}
