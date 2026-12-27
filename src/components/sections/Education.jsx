@@ -1,6 +1,6 @@
-import Reveal from '../components/ui/Reveal';
-import SectionHeading from '../components/ui/SectionHeading';
-import { education } from '../data/resumeData';
+import Reveal from '../ui/Reveal';
+import SectionHeading from '../ui/SectionHeading';
+import { education } from '../../data/resumeData';
 
 function Education() {
   return (

@@ -1,6 +1,6 @@
 import { FiArrowUpRight } from 'react-icons/fi';
-import Reveal from '../components/ui/Reveal';
-import { personalInfo } from '../data/resumeData';
+import Reveal from '../ui/Reveal';
+import { personalInfo } from '../../data/resumeData';
 
 function Contact() {
   return (

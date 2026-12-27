@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import {
   FiArrowDownRight, FiArrowUpRight, FiCode, FiCpu, FiDownload, FiGithub, FiLinkedin, FiMail,
 } from 'react-icons/fi';
-import { personalInfo } from '../data/resumeData';
+import { personalInfo } from '../../data/resumeData';
 
 function Hero() {
   return (

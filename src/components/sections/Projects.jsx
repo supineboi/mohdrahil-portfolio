@@ -1,8 +1,8 @@
 import { FiArrowUpRight, FiCheckCircle, FiExternalLink } from 'react-icons/fi';
-import Reveal from '../components/ui/Reveal';
-import SectionHeading from '../components/ui/SectionHeading';
-import TechnologyBadge from '../components/ui/TechnologyBadge';
-import { projects } from '../data/resumeData';
+import Reveal from '../ui/Reveal';
+import SectionHeading from '../ui/SectionHeading';
+import TechnologyBadge from '../ui/TechnologyBadge';
+import { projects } from '../../data/resumeData';
 
 function ProjectCard({ project }) {
   return (

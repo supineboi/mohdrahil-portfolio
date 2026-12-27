@@ -1,7 +1,7 @@
 import { FiArrowUpRight } from 'react-icons/fi';
-import Reveal from '../components/ui/Reveal';
-import SectionHeading from '../components/ui/SectionHeading';
-import { highlights, personalInfo, summary } from '../data/resumeData';
+import Reveal from '../ui/Reveal';
+import SectionHeading from '../ui/SectionHeading';
+import { highlights, personalInfo, summary } from '../../data/resumeData';
 
 function About() {
   return (

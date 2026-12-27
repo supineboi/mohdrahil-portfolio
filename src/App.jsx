@@ -1,10 +1,10 @@
-import About from './sections/About';
-import Contact from './sections/Contact';
-import Education from './sections/Education';
-import Experience from './sections/Experience';
-import Hero from './sections/Hero';
-import Projects from './sections/Projects';
-import Skills from './sections/Skills';
+import About from './components/sections/About';
+import Contact from './components/sections/Contact';
+import Education from './components/sections/Education';
+import Experience from './components/sections/Experience';
+import Hero from './components/sections/Hero';
+import Projects from './components/sections/Projects';
+import Skills from './components/sections/Skills';
 import Footer from './components/layout/Footer';
 import Header from './components/layout/Header';
 
