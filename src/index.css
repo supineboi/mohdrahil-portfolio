@@ -229,7 +229,7 @@ html.has-three-cursor input, html.has-three-cursor textarea, html.has-three-curs
 .theme-control { position: relative; z-index: 2; }
 .theme-toggle { display: inline-grid; width: 38px; height: 38px; place-items: center; border: 1px solid var(--line); border-radius: 2px; color: var(--text); background: transparent; cursor: pointer; transition: border-color .2s ease, color .2s ease, transform .2s ease; }
 .theme-toggle:hover { border-color: var(--accent-violet); color: var(--accent-violet); transform: translateY(-2px); }
-.theme-toggle svg { width: 16px; height: 16px; }
+.theme-toggle svg { width: 24px; height: 24px; }
 .theme-menu { position: absolute; top: calc(100% + 10px); right: 0; z-index: 2; width: 222px; max-height: min(480px, calc(100vh - 96px)); overflow-y: auto; overscroll-behavior: contain; padding: 8px; border: 1px solid var(--line); background: var(--panel-raised); box-shadow: 5px 5px 0 var(--accent-violet); }
 .theme-menu-heading { margin: 7px 9px 6px; color: var(--faint); font: 8px var(--mono); letter-spacing: .12em; text-transform: uppercase; }
 .theme-menu-divider { height: 1px; margin: 8px 5px; background: var(--line); }
@@ -242,7 +242,8 @@ html.has-three-cursor input, html.has-three-cursor textarea, html.has-three-curs
 .palette-option .palette-swatches { display: inline-flex; flex: 0 0 42px; gap: 3px; }
 .palette-swatches i { width: 10px; height: 14px; display: block; border: 1px solid color-mix(in srgb, var(--text) 16%, transparent); border-radius: 4px; }
 .palette-option-name { flex: 1; }
-.menu-toggle { display: none; border: 1px solid var(--line); border-radius: 2px; color: var(--text); background: var(--panel); font-size: 22px; cursor: pointer; }
+.menu-toggle { display: none; border: 1px solid var(--line); border-radius: 2px; color: var(--text); background: transparent; font-size: 24px; width: 38px; height: 38px; cursor: pointer; }
+.menu-toggle:hover { border-color: var(--accent-violet); color: var(--accent-violet); transform: translateY(-2px); }
 .initial-loader { position: fixed; inset: 0; z-index: 100; display: grid; place-items: center; overflow: auto; padding: 24px; background: var(--bg); color: var(--text); }
 .initial-loader::before { content: ""; position: absolute; inset: 0; pointer-events: none; opacity: .65; background-image: radial-gradient(var(--texture) .8px, transparent .8px); background-size: 18px 18px; }
 .loader-console { position: relative; width: min(920px, 100%); border: 1px solid var(--line); background: var(--panel); box-shadow: 8px 8px 0 var(--accent-violet); }
@@ -489,7 +490,7 @@ html.has-three-cursor input, html.has-three-cursor textarea, html.has-three-curs
   .section-wrap, .nav-shell { width: min(100% - 40px, 520px); }
   .nav-shell { height: 66px; }
   .site-header .wordmark-logo { width: clamp(140px, 38vw, 164px); }
-  .menu-toggle { display: block; }
+  .menu-toggle { display: flex; justify-content: center; align-items: center;}
   .nav-links { display: none; position: absolute; top: 65px; left: 0; right: 0; padding: 22px 24px 25px; flex-direction: column; align-items: stretch; gap: 0; background: var(--header-bg); border-bottom: 1px solid var(--line); }
   .nav-links-open { display: flex; }
   .nav-links a { padding: 13px 0; border-bottom: 1px solid var(--line); }
